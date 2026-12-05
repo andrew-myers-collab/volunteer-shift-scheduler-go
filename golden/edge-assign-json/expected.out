@@ -1,0 +1,119 @@
+{
+  "label": "Schedule",
+  "seats": 8,
+  "filled": 6,
+  "gaps": [
+    {
+      "shift_id": "S4",
+      "date": "2026-08-04",
+      "role": "packer",
+      "seat": 3,
+      "code": "GAP003",
+      "text": "Tue Aug 04, 08:15-10:45, packer, seat 3: no one is free who can do this role. 3 people can work as packer but would pass the hour cap: Demo, Alpha, Demo Beta, Demo Delta. 1 person can work as packer but is busy: D03."
+    },
+    {
+      "shift_id": "S5",
+      "date": "2026-08-05",
+      "role": "translator",
+      "seat": 1,
+      "code": "GAP002",
+      "text": "Wed Aug 05, 10:00-11:00, translator, seat 1: people are available, but no one can do the role translator."
+    }
+  ],
+  "fairness": {
+    "score": 0.7222,
+    "min_hours": 0.0,
+    "max_hours": 9.0,
+    "zero_shift_people": [
+      "D02"
+    ]
+  },
+  "swaps": 0,
+  "issues": [
+    "SCH005 warning: availability.csv line 14: unknown person 'D99' or shift 'S1'; the row is skipped",
+    "SCH005 warning: availability.csv line 15: unknown person 'D01' or shift 'S99'; the row is skipped",
+    "SCH002 warning: no person has the role 'translator'"
+  ],
+  "schedule": [
+    {
+      "shift_id": "S1",
+      "date": "2026-08-03",
+      "start": "09:00",
+      "end": "12:00",
+      "role": "packer",
+      "seat": 1,
+      "person_id": "D03",
+      "name": "D03"
+    },
+    {
+      "shift_id": "S1",
+      "date": "2026-08-03",
+      "start": "09:00",
+      "end": "12:00",
+      "role": "packer",
+      "seat": 2,
+      "person_id": "D01",
+      "name": "Demo, Alpha"
+    },
+    {
+      "shift_id": "S2",
+      "date": "2026-08-03",
+      "start": "12:00",
+      "end": "15:30",
+      "role": "packer",
+      "seat": 1,
+      "person_id": "D03",
+      "name": "D03"
+    },
+    {
+      "shift_id": "S3",
+      "date": "2026-08-03",
+      "start": "14:00",
+      "end": "16:00",
+      "role": "greeter",
+      "seat": 1,
+      "person_id": "D04",
+      "name": "Demo Delta"
+    },
+    {
+      "shift_id": "S4",
+      "date": "2026-08-04",
+      "start": "08:15",
+      "end": "10:45",
+      "role": "packer",
+      "seat": 1,
+      "person_id": "D03",
+      "name": "D03"
+    },
+    {
+      "shift_id": "S4",
+      "date": "2026-08-04",
+      "start": "08:15",
+      "end": "10:45",
+      "role": "packer",
+      "seat": 2,
+      "person_id": "D01",
+      "name": "Demo, Alpha"
+    },
+    {
+      "shift_id": "S4",
+      "date": "2026-08-04",
+      "start": "08:15",
+      "end": "10:45",
+      "role": "packer",
+      "seat": 3,
+      "person_id": "",
+      "name": ""
+    },
+    {
+      "shift_id": "S5",
+      "date": "2026-08-05",
+      "start": "10:00",
+      "end": "11:00",
+      "role": "translator",
+      "seat": 1,
+      "person_id": "",
+      "name": ""
+    }
+  ]
+}

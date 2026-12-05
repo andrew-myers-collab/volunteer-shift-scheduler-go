@@ -1,0 +1,9 @@
+SCH015 error: schedule line 9: unknown person P99
+SCH015 error: schedule line 10: seat '9' does not exist in S4/x
+SCH015 error: schedule line 11: unknown shift or role S9/x
+SCH010 error: schedule line 3: Di (P4) is not available for S1 Wed Jul 01, 09:00-13:00, x
+SCH014 error: schedule line 4: Bob (P2) is in shift S1 more than once
+SCH012 error: schedule line 5: Bob (P2) has another shift that overlaps S2 Wed Jul 01, 11:00-15:00, x
+SCH011 error: schedule line 6: Di (P4) cannot do the role y
+SCH013 error: schedule line 8: Ann (P1) is over the cap of 4.0 hours
+Checked 7 filled seats: 8 rule problems, 1 unfilled seats.

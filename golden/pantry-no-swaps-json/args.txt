@@ -1,0 +1,8 @@
+assign
+shifts.csv
+people.csv
+availability.csv
+--format
+json
+--max-swaps
+0

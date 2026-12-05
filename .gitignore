@@ -1,0 +1,12 @@
+# Build output
+/volunteer-shift-scheduler-go
+/volunteer-shift-scheduler-go.exe
+*.exe
+*.test
+*.wasm
+coverage.*
+demo-output.txt
+/schedule.csv
+/sample/
+.idea/
+.vscode/

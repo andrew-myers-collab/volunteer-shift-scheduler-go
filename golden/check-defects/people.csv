@@ -1,0 +1,5 @@
+person_id,name,roles,max_hours,preferred_role
+P1,Ann,x,4,
+P2,Bob,x|y,20,
+P3,Cy,x,20,
+P4,Di,x,20,

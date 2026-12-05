@@ -1,0 +1,11 @@
+Schedule: 8 seats, 6 filled, 2 gaps.
+Hours per person: min 0.0, max 9.0. Fairness score 0.72 (1.00 = equal).
+Swap improvement moved 0 assignments.
+FAIR001 Demo Beta (D02) had availability but got no shift.
+Input notes:
+  SCH005 warning: availability.csv line 14: unknown person 'D99' or shift 'S1'; the row is skipped
+  SCH005 warning: availability.csv line 15: unknown person 'D01' or shift 'S99'; the row is skipped
+  SCH002 warning: no person has the role 'translator'
+Gaps:
+  Tue Aug 04, 08:15-10:45, packer, seat 3: no one is free who can do this role. 3 people can work as packer but would pass the hour cap: Demo, Alpha, Demo Beta, Demo Delta. 1 person can work as packer but is busy: D03. [GAP003]
+  Wed Aug 05, 10:00-11:00, translator, seat 1: people are available, but no one can do the role translator. [GAP002]

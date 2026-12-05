@@ -1,0 +1,461 @@
+{
+  "label": "Schedule",
+  "seats": 40,
+  "filled": 35,
+  "gaps": [
+    {
+      "shift_id": "S18",
+      "date": "2026-07-04",
+      "role": "driver",
+      "seat": 1,
+      "code": "GAP004",
+      "text": "Sat Jul 04, 11:00-15:00, driver, seat 1: no one is free who can do this role. 1 person can work as driver but is busy: Volunteer 02."
+    },
+    {
+      "shift_id": "S07",
+      "date": "2026-07-25",
+      "role": "driver",
+      "seat": 1,
+      "code": "GAP003",
+      "text": "Sat Jul 25, 09:00-13:00, driver, seat 1: no one is free who can do this role. 1 person can work as driver but would pass the hour cap: Volunteer 03."
+    },
+    {
+      "shift_id": "S19",
+      "date": "2026-07-30",
+      "role": "cashier",
+      "seat": 1,
+      "code": "GAP001",
+      "text": "Thu Jul 30, 09:00-12:00, cashier, seat 1: no one is available for this shift."
+    },
+    {
+      "shift_id": "S19",
+      "date": "2026-07-30",
+      "role": "greeter",
+      "seat": 1,
+      "code": "GAP001",
+      "text": "Thu Jul 30, 09:00-12:00, greeter, seat 1: no one is available for this shift."
+    },
+    {
+      "shift_id": "S20",
+      "date": "2026-07-31",
+      "role": "translator",
+      "seat": 1,
+      "code": "GAP002",
+      "text": "Fri Jul 31, 14:00-18:00, translator, seat 1: people are available, but no one can do the role translator."
+    }
+  ],
+  "fairness": {
+    "score": 0.8906,
+    "min_hours": 0.0,
+    "max_hours": 18.0,
+    "zero_shift_people": [
+      "V22"
+    ]
+  },
+  "swaps": 0,
+  "issues": [
+    "SCH002 warning: no person has the role 'translator'"
+  ],
+  "schedule": [
+    {
+      "shift_id": "S13",
+      "date": "2026-07-01",
+      "start": "17:00",
+      "end": "20:00",
+      "role": "cashier",
+      "seat": 1,
+      "person_id": "V23",
+      "name": "Volunteer 23"
+    },
+    {
+      "shift_id": "S13",
+      "date": "2026-07-01",
+      "start": "17:00",
+      "end": "20:00",
+      "role": "driver",
+      "seat": 1,
+      "person_id": "V05",
+      "name": "Volunteer 05"
+    },
+    {
+      "shift_id": "S01",
+      "date": "2026-07-04",
+      "start": "09:00",
+      "end": "13:00",
+      "role": "driver",
+      "seat": 1,
+      "person_id": "V02",
+      "name": "Volunteer 02"
+    },
+    {
+      "shift_id": "S01",
+      "date": "2026-07-04",
+      "start": "09:00",
+      "end": "13:00",
+      "role": "sorter",
+      "seat": 1,
+      "person_id": "V06",
+      "name": "Volunteer 06"
+    },
+    {
+      "shift_id": "S18",
+      "date": "2026-07-04",
+      "start": "11:00",
+      "end": "15:00",
+      "role": "driver",
+      "seat": 1,
+      "person_id": "",
+      "name": ""
+    },
+    {
+      "shift_id": "S18",
+      "date": "2026-07-04",
+      "start": "11:00",
+      "end": "15:00",
+      "role": "sorter",
+      "seat": 1,
+      "person_id": "V08",
+      "name": "Volunteer 08"
+    },
+    {
+      "shift_id": "S02",
+      "date": "2026-07-04",
+      "start": "13:00",
+      "end": "17:00",
+      "role": "cashier",
+      "seat": 1,
+      "person_id": "V09",
+      "name": "Volunteer 09"
+    },
+    {
+      "shift_id": "S02",
+      "date": "2026-07-04",
+      "start": "13:00",
+      "end": "17:00",
+      "role": "greeter",
+      "seat": 1,
+      "person_id": "V07",
+      "name": "Volunteer 07"
+    },
+    {
+      "shift_id": "S09",
+      "date": "2026-07-05",
+      "start": "10:00",
+      "end": "14:00",
+      "role": "greeter",
+      "seat": 1,
+      "person_id": "V04",
+      "name": "Volunteer 04"
+    },
+    {
+      "shift_id": "S09",
+      "date": "2026-07-05",
+      "start": "10:00",
+      "end": "14:00",
+      "role": "sorter",
+      "seat": 1,
+      "person_id": "V01",
+      "name": "Volunteer 01"
+    },
+    {
+      "shift_id": "S14",
+      "date": "2026-07-08",
+      "start": "17:00",
+      "end": "20:00",
+      "role": "cashier",
+      "seat": 1,
+      "person_id": "V18",
+      "name": "Volunteer 18"
+    },
+    {
+      "shift_id": "S14",
+      "date": "2026-07-08",
+      "start": "17:00",
+      "end": "20:00",
+      "role": "driver",
+      "seat": 1,
+      "person_id": "V01",
+      "name": "Volunteer 01"
+    },
+    {
+      "shift_id": "S03",
+      "date": "2026-07-11",
+      "start": "09:00",
+      "end": "13:00",
+      "role": "driver",
+      "seat": 1,
+      "person_id": "V24",
+      "name": "Volunteer 24"
+    },
+    {
+      "shift_id": "S03",
+      "date": "2026-07-11",
+      "start": "09:00",
+      "end": "13:00",
+      "role": "sorter",
+      "seat": 1,
+      "person_id": "V05",
+      "name": "Volunteer 05"
+    },
+    {
+      "shift_id": "S04",
+      "date": "2026-07-11",
+      "start": "13:00",
+      "end": "17:00",
+      "role": "cashier",
+      "seat": 1,
+      "person_id": "V24",
+      "name": "Volunteer 24"
+    },
+    {
+      "shift_id": "S04",
+      "date": "2026-07-11",
+      "start": "13:00",
+      "end": "17:00",
+      "role": "greeter",
+      "seat": 1,
+      "person_id": "V15",
+      "name": "Volunteer 15"
+    },
+    {
+      "shift_id": "S10",
+      "date": "2026-07-12",
+      "start": "10:00",
+      "end": "14:00",
+      "role": "greeter",
+      "seat": 1,
+      "person_id": "V17",
+      "name": "Volunteer 17"
+    },
+    {
+      "shift_id": "S10",
+      "date": "2026-07-12",
+      "start": "10:00",
+      "end": "14:00",
+      "role": "sorter",
+      "seat": 1,
+      "person_id": "V12",
+      "name": "Volunteer 12"
+    },
+    {
+      "shift_id": "S15",
+      "date": "2026-07-15",
+      "start": "17:00",
+      "end": "20:00",
+      "role": "cashier",
+      "seat": 1,
+      "person_id": "V14",
+      "name": "Volunteer 14"
+    },
+    {
+      "shift_id": "S15",
+      "date": "2026-07-15",
+      "start": "17:00",
+      "end": "20:00",
+      "role": "driver",
+      "seat": 1,
+      "person_id": "V24",
+      "name": "Volunteer 24"
+    },
+    {
+      "shift_id": "S05",
+      "date": "2026-07-18",
+      "start": "09:00",
+      "end": "13:00",
+      "role": "driver",
+      "seat": 1,
+      "person_id": "V03",
+      "name": "Volunteer 03"
+    },
+    {
+      "shift_id": "S05",
+      "date": "2026-07-18",
+      "start": "09:00",
+      "end": "13:00",
+      "role": "sorter",
+      "seat": 1,
+      "person_id": "V10",
+      "name": "Volunteer 10"
+    },
+    {
+      "shift_id": "S06",
+      "date": "2026-07-18",
+      "start": "13:00",
+      "end": "17:00",
+      "role": "cashier",
+      "seat": 1,
+      "person_id": "V20",
+      "name": "Volunteer 20"
+    },
+    {
+      "shift_id": "S06",
+      "date": "2026-07-18",
+      "start": "13:00",
+      "end": "17:00",
+      "role": "greeter",
+      "seat": 1,
+      "person_id": "V11",
+      "name": "Volunteer 11"
+    },
+    {
+      "shift_id": "S11",
+      "date": "2026-07-19",
+      "start": "10:00",
+      "end": "14:00",
+      "role": "greeter",
+      "seat": 1,
+      "person_id": "V13",
+      "name": "Volunteer 13"
+    },
+    {
+      "shift_id": "S11",
+      "date": "2026-07-19",
+      "start": "10:00",
+      "end": "14:00",
+      "role": "sorter",
+      "seat": 1,
+      "person_id": "V24",
+      "name": "Volunteer 24"
+    },
+    {
+      "shift_id": "S16",
+      "date": "2026-07-22",
+      "start": "17:00",
+      "end": "20:00",
+      "role": "cashier",
+      "seat": 1,
+      "person_id": "V21",
+      "name": "Volunteer 21"
+    },
+    {
+      "shift_id": "S16",
+      "date": "2026-07-22",
+      "start": "17:00",
+      "end": "20:00",
+      "role": "driver",
+      "seat": 1,
+      "person_id": "V24",
+      "name": "Volunteer 24"
+    },
+    {
+      "shift_id": "S07",
+      "date": "2026-07-25",
+      "start": "09:00",
+      "end": "13:00",
+      "role": "driver",
+      "seat": 1,
+      "person_id": "",
+      "name": ""
+    },
+    {
+      "shift_id": "S07",
+      "date": "2026-07-25",
+      "start": "09:00",
+      "end": "13:00",
+      "role": "sorter",
+      "seat": 1,
+      "person_id": "V11",
+      "name": "Volunteer 11"
+    },
+    {
+      "shift_id": "S08",
+      "date": "2026-07-25",
+      "start": "13:00",
+      "end": "17:00",
+      "role": "cashier",
+      "seat": 1,
+      "person_id": "V19",
+      "name": "Volunteer 19"
+    },
+    {
+      "shift_id": "S08",
+      "date": "2026-07-25",
+      "start": "13:00",
+      "end": "17:00",
+      "role": "greeter",
+      "seat": 1,
+      "person_id": "V16",
+      "name": "Volunteer 16"
+    },
+    {
+      "shift_id": "S12",
+      "date": "2026-07-26",
+      "start": "10:00",
+      "end": "14:00",
+      "role": "greeter",
+      "seat": 1,
+      "person_id": "V19",
+      "name": "Volunteer 19"
+    },
+    {
+      "shift_id": "S12",
+      "date": "2026-07-26",
+      "start": "10:00",
+      "end": "14:00",
+      "role": "sorter",
+      "seat": 1,
+      "person_id": "V08",
+      "name": "Volunteer 08"
+    },
+    {
+      "shift_id": "S17",
+      "date": "2026-07-29",
+      "start": "17:00",
+      "end": "20:00",
+      "role": "cashier",
+      "seat": 1,
+      "person_id": "V21",
+      "name": "Volunteer 21"
+    },
+    {
+      "shift_id": "S17",
+      "date": "2026-07-29",
+      "start": "17:00",
+      "end": "20:00",
+      "role": "driver",
+      "seat": 1,
+      "person_id": "V04",
+      "name": "Volunteer 04"
+    },
+    {
+      "shift_id": "S19",
+      "date": "2026-07-30",
+      "start": "09:00",
+      "end": "12:00",
+      "role": "cashier",
+      "seat": 1,
+      "person_id": "",
+      "name": ""
+    },
+    {
+      "shift_id": "S19",
+      "date": "2026-07-30",
+      "start": "09:00",
+      "end": "12:00",
+      "role": "greeter",
+      "seat": 1,
+      "person_id": "",
+      "name": ""
+    },
+    {
+      "shift_id": "S20",
+      "date": "2026-07-31",
+      "start": "14:00",
+      "end": "18:00",
+      "role": "sorter",
+      "seat": 1,
+      "person_id": "V01",
+      "name": "Volunteer 01"
+    },
+    {
+      "shift_id": "S20",
+      "date": "2026-07-31",
+      "start": "14:00",
+      "end": "18:00",
+      "role": "translator",
+      "seat": 1,
+      "person_id": "",
+      "name": ""
+    }
+  ]
+}

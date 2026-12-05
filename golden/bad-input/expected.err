@@ -1,0 +1,9 @@
+SCH001 error: shifts.csv line 2: bad time '9:00'-'13:00' (use HH:MM)
+SCH001 error: shifts.csv line 3: bad date '2026-02-30'
+SCH001 error: shifts.csv line 4: shift crosses midnight or ends before it starts
+SCH004 error: shifts.csv line 5: seats '0' is not a positive integer
+SCH003 error: shifts.csv line 7: duplicate row for shift S5, role x
+INPUT error: shifts.csv line 8: shift_id and role are required
+INPUT error: people.csv line 3: duplicate person_id P1
+INPUT error: people.csv line 4: max_hours 'lots' is not a number
+INPUT error: people.csv line 5: person_id is required

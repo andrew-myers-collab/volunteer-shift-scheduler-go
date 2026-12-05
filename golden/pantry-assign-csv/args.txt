@@ -1,0 +1,6 @@
+assign
+shifts.csv
+people.csv
+availability.csv
+--format
+csv

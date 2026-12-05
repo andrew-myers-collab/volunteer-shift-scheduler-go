@@ -1,0 +1,25 @@
+person_id,name,roles,max_hours,preferred_role
+V01,Volunteer 01,driver|sorter,16,driver
+V02,Volunteer 02,driver|cashier,12,driver
+V03,Volunteer 03,driver,4,driver
+V04,Volunteer 04,driver|greeter,12,greeter
+V05,Volunteer 05,driver|sorter,10,sorter
+V06,Volunteer 06,sorter,8,sorter
+V07,Volunteer 07,sorter|greeter,8,greeter
+V08,Volunteer 08,sorter,12,sorter
+V09,Volunteer 09,sorter|cashier,8,cashier
+V10,Volunteer 10,sorter,8,sorter
+V11,Volunteer 11,sorter|greeter,12,sorter
+V12,Volunteer 12,sorter,6,sorter
+V13,Volunteer 13,greeter,8,greeter
+V14,Volunteer 14,greeter|cashier,8,cashier
+V15,Volunteer 15,greeter,12,greeter
+V16,Volunteer 16,greeter|sorter,6,greeter
+V17,Volunteer 17,greeter,8,greeter
+V18,Volunteer 18,cashier,8,cashier
+V19,Volunteer 19,cashier|greeter,12,cashier
+V20,Volunteer 20,cashier,8,cashier
+V21,Volunteer 21,cashier|sorter,10,cashier
+V22,Volunteer 22,cashier,8,cashier
+V23,Volunteer 23,cashier|greeter,8,greeter
+V24,Volunteer 24,sorter|driver|greeter|cashier,40,sorter

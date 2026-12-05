@@ -1,0 +1,5 @@
+person_id,name,roles,max_hours,preferred_role
+D01,"Demo, Alpha",packer| greeter ,7.5,greeter
+D02,Demo Beta,packer,0,packer
+D03,,packer,20,packer
+D04,Demo Delta,greeter|packer,3,packer

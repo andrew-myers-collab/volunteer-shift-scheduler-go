@@ -1,0 +1,46 @@
+{
+  "label": "Schedule",
+  "seats": 3,
+  "filled": 3,
+  "gaps": [],
+  "fairness": {
+    "score": 1.0,
+    "min_hours": 4.0,
+    "max_hours": 8.0,
+    "zero_shift_people": []
+  },
+  "swaps": 0,
+  "issues": [],
+  "schedule": [
+    {
+      "shift_id": "A",
+      "date": "2026-07-01",
+      "start": "09:00",
+      "end": "13:00",
+      "role": "sorter",
+      "seat": 1,
+      "person_id": "V01",
+      "name": "Volunteer 01"
+    },
+    {
+      "shift_id": "B",
+      "date": "2026-07-02",
+      "start": "09:00",
+      "end": "13:00",
+      "role": "sorter",
+      "seat": 1,
+      "person_id": "V02",
+      "name": "Volunteer 02"
+    },
+    {
+      "shift_id": "C",
+      "date": "2026-07-03",
+      "start": "09:00",
+      "end": "13:00",
+      "role": "sorter",
+      "seat": 1,
+      "person_id": "V02",
+      "name": "Volunteer 02"
+    }
+  ]
+}

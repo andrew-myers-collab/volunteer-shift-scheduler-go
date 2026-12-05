@@ -1,0 +1,41 @@
+shift_id,date,start,end,role,seat,person_id,name
+S13,2026-07-01,17:00,20:00,cashier,1,V23,Volunteer 23
+S13,2026-07-01,17:00,20:00,driver,1,V02,Volunteer 02
+S01,2026-07-04,09:00,13:00,driver,1,V02,Volunteer 02
+S01,2026-07-04,09:00,13:00,sorter,1,V06,Volunteer 06
+S18,2026-07-04,11:00,15:00,driver,1,,
+S18,2026-07-04,11:00,15:00,sorter,1,V08,Volunteer 08
+S02,2026-07-04,13:00,17:00,cashier,1,V09,Volunteer 09
+S02,2026-07-04,13:00,17:00,greeter,1,V07,Volunteer 07
+S09,2026-07-05,10:00,14:00,greeter,1,V04,Volunteer 04
+S09,2026-07-05,10:00,14:00,sorter,1,V01,Volunteer 01
+S14,2026-07-08,17:00,20:00,cashier,1,V18,Volunteer 18
+S14,2026-07-08,17:00,20:00,driver,1,V01,Volunteer 01
+S03,2026-07-11,09:00,13:00,driver,1,V24,Volunteer 24
+S03,2026-07-11,09:00,13:00,sorter,1,V05,Volunteer 05
+S04,2026-07-11,13:00,17:00,cashier,1,V24,Volunteer 24
+S04,2026-07-11,13:00,17:00,greeter,1,V15,Volunteer 15
+S10,2026-07-12,10:00,14:00,greeter,1,V17,Volunteer 17
+S10,2026-07-12,10:00,14:00,sorter,1,V12,Volunteer 12
+S15,2026-07-15,17:00,20:00,cashier,1,V14,Volunteer 14
+S15,2026-07-15,17:00,20:00,driver,1,V24,Volunteer 24
+S05,2026-07-18,09:00,13:00,driver,1,V03,Volunteer 03
+S05,2026-07-18,09:00,13:00,sorter,1,V10,Volunteer 10
+S06,2026-07-18,13:00,17:00,cashier,1,V20,Volunteer 20
+S06,2026-07-18,13:00,17:00,greeter,1,V11,Volunteer 11
+S11,2026-07-19,10:00,14:00,greeter,1,V13,Volunteer 13
+S11,2026-07-19,10:00,14:00,sorter,1,V24,Volunteer 24
+S16,2026-07-22,17:00,20:00,cashier,1,V21,Volunteer 21
+S16,2026-07-22,17:00,20:00,driver,1,V24,Volunteer 24
+S07,2026-07-25,09:00,13:00,driver,1,,
+S07,2026-07-25,09:00,13:00,sorter,1,V11,Volunteer 11
+S08,2026-07-25,13:00,17:00,cashier,1,V22,Volunteer 22
+S08,2026-07-25,13:00,17:00,greeter,1,V16,Volunteer 16
+S12,2026-07-26,10:00,14:00,greeter,1,V19,Volunteer 19
+S12,2026-07-26,10:00,14:00,sorter,1,V08,Volunteer 08
+S17,2026-07-29,17:00,20:00,cashier,1,V21,Volunteer 21
+S17,2026-07-29,17:00,20:00,driver,1,V04,Volunteer 04
+S19,2026-07-30,09:00,12:00,cashier,1,,
+S19,2026-07-30,09:00,12:00,greeter,1,,
+S20,2026-07-31,14:00,18:00,sorter,1,V01,Volunteer 01
+S20,2026-07-31,14:00,18:00,translator,1,,

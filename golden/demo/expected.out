@@ -1,0 +1,12 @@
+Demo Community Pantry: 40 seats, 35 filled, 5 gaps.
+Hours per person: min 3.0, max 18.0. Fairness score 0.93 (1.00 = equal).
+Swap improvement moved 2 assignments.
+Input notes:
+  SCH002 warning: no person has the role 'translator'
+Gaps:
+  Sat Jul 04, 11:00-15:00, driver, seat 1: no one is free who can do this role. 1 person can work as driver but is busy: Volunteer 02. [GAP004]
+  Sat Jul 25, 09:00-13:00, driver, seat 1: no one is free who can do this role. 1 person can work as driver but would pass the hour cap: Volunteer 03. [GAP003]
+  Thu Jul 30, 09:00-12:00, cashier, seat 1: no one is available for this shift. [GAP001]
+  Thu Jul 30, 09:00-12:00, greeter, seat 1: no one is available for this shift. [GAP001]
+  Fri Jul 31, 14:00-18:00, translator, seat 1: people are available, but no one can do the role translator. [GAP002]
+Self-check: 35 filled seats checked against rules SCH010 to SCH015: 0 broken.
