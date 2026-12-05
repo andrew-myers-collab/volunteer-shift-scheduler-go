@@ -1,5 +1,7 @@
 # volunteer-shift-scheduler-go
 
+[![ci](https://github.com/andrew-myers-collab/volunteer-shift-scheduler-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/volunteer-shift-scheduler-go/actions/workflows/ci.yml)
+
 A Go port of the Python tool `volunteer-shift-scheduler`, with the same rules and the same results on the same synthetic data.
 
 ## Problem
